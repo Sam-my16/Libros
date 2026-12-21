@@ -1,0 +1,4 @@
+PyMuPDF==1.28.2
+markdown-it-py==4.4.0
+numpy==2.5.5
+docling==2.159.1
