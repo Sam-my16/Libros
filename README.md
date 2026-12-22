@@ -71,3 +71,7 @@ For tables, columns, and figures, download the Docling models.
 </details>
 
 The translation workflow is based on [gvmfhy’s PDF Translator](https://github.com/gvmfhy/pdf-translator).
+
+## License
+
+[MIT](LICENSE). It covers the code in this repository, not the books you convert. Dependencies keep their own licenses. In particular, [PyMuPDF](https://pymupdf.readthedocs.io/en/latest/about.html#license-and-copyright) is AGPL-3.0 or commercial, which matters if you redistribute Libros together with it.
